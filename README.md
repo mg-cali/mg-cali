@@ -10,6 +10,8 @@ I build small, useful tools for everyday problems, mostly solo, using AI coding 
 
 **[EVE Hangar Desk](https://github.com/mg-cali/eve-hangar-desk)**: A local-first companion for EVE Online that shows your characters, hangar value, the Jita market and industry recipes in one desk. It uses CCP's official SSO and ESI, keeps tokens encrypted on your machine, and sends nothing to outside servers. React 19, TanStack Start, PGLite.
 
+**[Tarkov Live Map](https://github.com/mg-cali/tarkov-live-map)**: A free, open-source Windows companion for Escape from Tarkov that reads your position from screenshot filenames and shows it on a live map in a browser on a second screen, phone or tablet, with extracts, quests, boss spawns, hazards and loot containers. It never reads game memory or touches the game process. C# / .NET 8.
+
 ## How I build
 
 - AI agents write most of the code. I set the goal, review the work, and test it.
